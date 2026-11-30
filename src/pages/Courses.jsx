@@ -192,8 +192,6 @@ export default function Courses() {
           name: 'Introduction to Agentic AI',
           provider: '1C Platform',
           description: 'Learn the fundamentals of building autonomous AI agents that can make decisions and take actions independently.',
-          rating: '4.9',
-          reviewCount: '2840',
         }}
       />
       <BreadcrumbNav items={[

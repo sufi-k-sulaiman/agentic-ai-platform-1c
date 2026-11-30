@@ -42,15 +42,6 @@ export default function Pricing() {
               { '@type': 'Offer', name: 'Professional', price: '99', priceCurrency: 'USD', description: 'Pro plan with 10 AI agents and 50K API calls' },
               { '@type': 'Offer', name: 'Enterprise', price: '0', priceCurrency: 'USD', description: 'Custom pricing - contact sales', availability: 'https://schema.org/InStock' },
             ],
-            aggregateRating: { '@type': 'AggregateRating', ratingValue: '4.8', reviewCount: '500' },
-          },
-          {
-            '@context': 'https://schema.org',
-            '@type': 'AggregateRating',
-            itemReviewed: { '@type': 'Service', name: '1C Platform' },
-            ratingValue: '4.9',
-            reviewCount: '500',
-            bestRating: '5',
           }
         ]}
 
