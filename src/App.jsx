@@ -16,6 +16,8 @@ import BlogEcommerceAIAutomation from '@/pages/BlogEcommerceAIAutomation';
 import BlogDigitalCommerceStrategy from '@/pages/BlogDigitalCommerceStrategy';
 import BlogTechTrendsEnterpriseAI from '@/pages/BlogTechTrendsEnterpriseAI';
 import AuthorSufiKhanSulaiman from '@/pages/AuthorSufiKhanSulaiman';
+import Insights from '@/pages/Insights';
+import InsightArticle from '@/pages/InsightArticle';
 
 const { Pages, Layout, mainPage } = pagesConfig;
 const mainPageKey = mainPage ?? Object.keys(Pages)[0];
@@ -100,6 +102,16 @@ const AuthenticatedApp = () => {
       <Route path="/ai-for/:industry/in/:location" element={
         <LayoutWrapper currentPageName="ProgrammaticSEO">
           <ProgrammaticSEO />
+        </LayoutWrapper>
+      } />
+      <Route path="/insights" element={
+        <LayoutWrapper currentPageName="Insights">
+          <Insights />
+        </LayoutWrapper>
+      } />
+      <Route path="/insights/:slug" element={
+        <LayoutWrapper currentPageName="Insights">
+          <InsightArticle />
         </LayoutWrapper>
       } />
       <Route path="/Newsroom" element={<Navigate to="/MediaNewsroom" replace />} />

@@ -365,6 +365,37 @@ export default function DataCenters() {
           </motion.div>
         </div>
       </section>
+      <section className="py-16 bg-white border-t border-gray-200">
+        <div className="max-w-6xl mx-auto px-6">
+          <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-2">Data center insights</h2>
+          <p className="text-gray-600 mb-8">
+            Field guides on AI operations, monitoring, maintenance, and service models.
+          </p>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            {[
+              { label: 'AI Data Center Operations Software', href: '/insights/ai-data-center-operations-software' },
+              { label: 'AI Data Center Monitoring Software', href: '/insights/ai-data-center-monitoring-software' },
+              { label: 'Data Center Maintenance', href: '/insights/data-center-maintenance' },
+              { label: 'Data Center Services', href: '/insights/data-center-services' },
+            ].map((item) => (
+              <Link
+                key={item.href}
+                to={item.href}
+                className="group flex items-start justify-between gap-3 p-5 rounded-xl border border-gray-200 hover:border-[#6209e6] hover:shadow-md transition-all"
+              >
+                <span className="font-semibold text-gray-900 group-hover:text-[#6209e6] transition-colors">
+                  {item.label}
+                </span>
+                <ArrowRight className="w-4 h-4 text-gray-400 group-hover:text-[#6209e6] shrink-0 mt-1" />
+              </Link>
+            ))}
+          </div>
+          <Link to="/insights" className="inline-flex items-center gap-1 mt-6 text-sm font-semibold text-[#6209e6] hover:underline">
+            All insights
+            <ArrowRight className="w-4 h-4" />
+          </Link>
+        </div>
+      </section>
       <FAQSection faqs={getFAQs('DataCenters')} />
       <RelatedContent
         currentPage="DataCenters"

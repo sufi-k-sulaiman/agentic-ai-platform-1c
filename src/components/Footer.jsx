@@ -25,6 +25,7 @@ const footerLinks = {
     { label: 'AI Glossary', href: createPageUrl('AIGlossary') },
     { label: 'Community', href: createPageUrl('Community') },
     { label: 'Blog', href: createPageUrl('Blog') },
+    { label: 'Insights', href: '/insights' },
     { label: 'Events', href: createPageUrl('Events') },
   ],
   support: [
