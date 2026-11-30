@@ -205,11 +205,23 @@
   <url><loc>https://1cplatform.com/Onboarding</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://1cplatform.com/GettingStartedGuide</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://1cplatform.com/ContactUs</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://1cplatform.com/CertificationDetail</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://1cplatform.com/CourseCategory</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://1cplatform.com/CourseDetail</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://1cplatform.com/LearningJourney</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://1cplatform.com/LearningTrack</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://1cplatform.com/CourseDetail?id=intro-agentic-ai</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://1cplatform.com/CourseDetail?id=advanced-agent-orchestration</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://1cplatform.com/CourseDetail?id=building-production-ai</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://1cplatform.com/CourseDetail?id=enterprise-security-ai</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://1cplatform.com/CourseCategory?id=agentic-ai-fundamentals</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://1cplatform.com/CourseCategory?id=platform-development</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://1cplatform.com/CourseCategory?id=enterprise-architecture</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://1cplatform.com/CourseCategory?id=security-compliance</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://1cplatform.com/CourseCategory?id=ai-model-training</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://1cplatform.com/CourseCategory?id=integration-patterns</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://1cplatform.com/LearningTrack?id=beginner-to-professional</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://1cplatform.com/LearningTrack?id=enterprise-architect</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://1cplatform.com/LearningTrack?id=developer-specialization</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://1cplatform.com/CertificationDetail?id=ai-specialist</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://1cplatform.com/CertificationDetail?id=ai-developer</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://1cplatform.com/CertificationDetail?id=ai-architect</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://1cplatform.com/VideoTutorialsGuide</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://1cplatform.com/DocAPIReference</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://1cplatform.com/DocAuthentication</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>

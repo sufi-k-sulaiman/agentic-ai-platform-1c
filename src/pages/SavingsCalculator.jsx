@@ -86,6 +86,7 @@ export default function SavingsCalculator() {
         url="/SavingsCalculator"
         keywords={['ROI calculator', 'savings calculator', 'cost reduction', 'productivity gains', 'AI ROI', 'business case']}
         image="https://images.unsplash.com/photo-1614628061581-e0b4c0e8e3c8?w=1200&h=630&fit=crop"
+        faq={getFAQs('SavingsCalculator')}
         product={{
           name: '1C Platform ROI Calculator',
           brand: '1C Platform',

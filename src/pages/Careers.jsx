@@ -216,6 +216,7 @@ export default function Careers() {
         url="/Careers"
         keywords={['careers', 'jobs', 'AI careers', 'engineering jobs', 'remote work', 'tech careers']}
         image="https://images.unsplash.com/photo-1522202172294-6940c44f7c74?w=1200&h=630&fit=crop"
+        faq={getFAQs('Careers')}
         breadcrumbs={[{ name: 'Home', url: '/' }, { name: 'Company', url: '/AboutUs' }, { name: 'Careers', url: '/Careers' }]}
         schemas={[
           {

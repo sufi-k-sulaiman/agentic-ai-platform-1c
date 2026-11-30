@@ -626,6 +626,7 @@ export default function Events() {
         description="Join AI conferences, workshops, webinars, and hackathons. Learn about agentic AI, generative AI, and autonomous agents from industry experts."
         url="/Events"
         keywords={['AI events', 'AI conferences', 'AI workshops', 'webinars', 'hackathons', 'tech events']}
+        faq={getFAQs('Events')}
         schemas={[
           {
             '@context': 'https://schema.org',

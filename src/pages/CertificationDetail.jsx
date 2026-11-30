@@ -203,7 +203,7 @@ export default function CertificationDetail() {
       <PageMeta 
         title={cert.title}
         description={cert.description}
-        url={`/certification-detail?id=${certId}`}
+        url={`/CertificationDetail?id=${certId}`}
         keywords={[cert.title, 'AI certification', cert.level, 'professional development']}
       />
       

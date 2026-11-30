@@ -491,7 +491,7 @@ export default function LearningTrack() {
       <PageMeta 
         title={track.title}
         description={track.description}
-        url={`/learning-track?id=${trackId}`}
+        url={`/LearningTrack?id=${trackId}`}
         keywords={['learning track', track.title, 'AI curriculum', 'structured learning']}
       />
       

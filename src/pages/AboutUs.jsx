@@ -91,6 +91,7 @@ export default function AboutUs() {
         url="/AboutUs"
         keywords={['about 1C Platform', 'AI company', 'enterprise AI leader', 'company values', 'AI innovation']}
         image="https://images.unsplash.com/photo-1521737859070-249a39c8e16e?w=1200&h=630&fit=crop"
+        faq={getFAQs('AboutUs')}
         breadcrumbs={[{ name: 'Home', url: '/' }, { name: 'About Us', url: '/AboutUs' }]}
         schemas={[{
           '@context': 'https://schema.org',

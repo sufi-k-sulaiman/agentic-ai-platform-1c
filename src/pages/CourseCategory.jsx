@@ -209,7 +209,7 @@ export default function CourseCategory() {
       <PageMeta 
         title={`${category.name} Courses`}
         description={category.description}
-        url={`/course-category?id=${categoryId}`}
+        url={`/CourseCategory?id=${categoryId}`}
         keywords={[category.name, 'AI courses', 'professional training', category.level]}
       />
       
