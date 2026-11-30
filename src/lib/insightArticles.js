@@ -6,6 +6,8 @@
  * the product or vertical page that owns the commercial intent.
  */
 
+import { additionalInsightArticles } from './insightArticlesPart2';
+
 export const insightClusters = [
   {
     id: 'data-center',
@@ -43,7 +45,7 @@ const CHART_IMG = 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?
 const ENGINEER_IMG = 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=1600&h=900&fit=crop';
 const AIRPORT_IMG = 'https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1600&h=900&fit=crop';
 
-export const insightArticles = [
+const baseInsightArticles = [
   /* ------------------------------------------------------------------ */
   /* DATA CENTER                                                         */
   /* ------------------------------------------------------------------ */
@@ -1208,6 +1210,9 @@ export const insightArticles = [
     ],
   },
 ];
+
+// Part 2 (comparison, governance, glossary, voice, industry) lives in its own module.
+export const insightArticles = [...baseInsightArticles, ...additionalInsightArticles];
 
 export function getInsightBySlug(slug) {
   return insightArticles.find((a) => a.slug === slug) || null;
