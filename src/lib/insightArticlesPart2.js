@@ -464,6 +464,7 @@ export const additionalInsightArticles = [
     ],
     related: [
       { label: 'AI Glossary', url: '/AIGlossary' },
+      { label: 'Context Window Optimization', url: '/BlogContextWindowOptimization' },
       { label: 'Agentic AI Platform', url: '/insights/agentic-ai-platform' },
       { label: 'Agentic Observability', url: '/insights/agentic-observability' },
     ],
