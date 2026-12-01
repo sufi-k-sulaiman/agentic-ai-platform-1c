@@ -6,7 +6,7 @@
   <url><loc>https://1cplatform.com/CloudPlatform</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://1cplatform.com/DeveloperTools</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://1cplatform.com/Cyber</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://1cplatform.com/CyberShield</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://1cplatform.com/CyberShield</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://1cplatform.com/AIOverview</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://1cplatform.com/Pricing</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://1cplatform.com/SavingsCalculator</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -271,4 +271,8 @@
   <url><loc>https://1cplatform.com/insights/public-safety-platform</loc><lastmod>2026-10-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://1cplatform.com/insights/enterprise-cloud-suite</loc><lastmod>2026-10-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://1cplatform.com/insights/plataforma-1c-games</loc><lastmod>2026-10-24</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://1cplatform.com/insights/cybershield-vs-siem</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://1cplatform.com/insights/agentic-security-autonomous-threat-defense</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://1cplatform.com/insights/ai-soc-automation</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://1cplatform.com/insights/explainable-ai-security</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>

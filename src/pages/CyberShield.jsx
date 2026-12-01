@@ -61,10 +61,10 @@ export default function CyberShield() {
     <InternalLinker currentPage="CyberShield">
       <div className="bg-white">
         <PageMeta
-          title="CyberShield — AI-Driven Cybersecurity & Threat Defense Platform"
-          description="CyberShield is an enterprise-grade, AI-powered cybersecurity framework with multi-agent orchestration, graph-native attack-path analytics, explainable AI, and continuous compliance mapping."
+          title="CyberShield — AI Cybersecurity Platform & Autonomous Threat Defense"
+          description="AI cybersecurity platform with multi-agent threat detection, sub-minute containment, explainable AI, and continuous NIST, ISO 27001, SOC 2 and GDPR mapping."
           url="/CyberShield"
-          keywords={['CyberShield', 'AI cybersecurity', 'threat defense platform', 'multi-agent AI security', 'SOC automation', 'compliance automation', 'explainable AI security']}
+          keywords={['CyberShield', 'AI cybersecurity platform', 'AI cybersecurity', 'agentic security', 'autonomous threat defense', 'multi-agent AI security', 'AI SOC automation', 'SOC automation', 'threat detection', 'compliance automation', 'explainable AI security', 'attack-path analytics']}
           image="https://images.unsplash.com/photo-1563206157-b3e1599f7397?w=1200&h=630&fit=crop"
           service={{ type: 'AI Cybersecurity Platform', areaServed: 'Worldwide' }}
           product={{
@@ -74,7 +74,7 @@ export default function CyberShield() {
             description: 'Multi-agent AI threat-defense platform for autonomous detection, containment, and continuous compliance mapping.',
           }}
           faq={faqs}
-          webPage={{ lastReviewed: '2026-10-31' }}
+          webPage={{ lastReviewed: '2026-12-01' }}
         />
 
         <BreadcrumbNav items={[{ label: 'CyberShield' }]} />
@@ -160,6 +160,45 @@ export default function CyberShield() {
                 <Link to="/Cyber">Explore Trust &amp; Compliance</Link>
               </Button>
             </div>
+          </div>
+        </section>
+
+        {/* Security insights — internal links into the CyberShield article cluster */}
+        <section className="py-16 lg:py-20 bg-[#FFFFF4] border-t border-[#003DA5]/10">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#001B4D] mb-2">
+              CyberShield insights
+            </h2>
+            <p className="text-[#001B4D]/65 mb-8 max-w-2xl">
+              How AI-native security compares to a SIEM, where autonomy has to stop, and what
+              auditors ask for.
+            </p>
+            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              {[
+                { label: 'CyberShield vs SIEM', href: '/insights/cybershield-vs-siem' },
+                { label: 'Agentic Security Explained', href: '/insights/agentic-security-autonomous-threat-defense' },
+                { label: 'AI SOC Automation', href: '/insights/ai-soc-automation' },
+                { label: 'Explainable AI in Security', href: '/insights/explainable-ai-security' },
+              ].map((item) => (
+                <Link
+                  key={item.href}
+                  to={item.href}
+                  className="group flex items-start justify-between gap-3 p-5 rounded-xl border border-[#003DA5]/15 bg-white hover:border-[#003DA5] hover:shadow-md transition-all"
+                >
+                  <span className="font-semibold text-[#001B4D] group-hover:text-[#003DA5] transition-colors">
+                    {item.label}
+                  </span>
+                  <ArrowRight className="w-4 h-4 text-[#001B4D]/40 group-hover:text-[#003DA5] shrink-0 mt-1" />
+                </Link>
+              ))}
+            </div>
+            <Link
+              to="/insights"
+              className="inline-flex items-center gap-1 mt-6 text-sm font-semibold text-[#003DA5] hover:underline"
+            >
+              All insights
+              <ArrowRight className="w-4 h-4" />
+            </Link>
           </div>
         </section>
 

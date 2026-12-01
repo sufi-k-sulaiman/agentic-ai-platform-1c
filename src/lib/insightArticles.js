@@ -7,6 +7,7 @@
  */
 
 import { additionalInsightArticles } from './insightArticlesPart2';
+import { securityInsightArticles } from './insightArticlesSecurity';
 
 export const insightClusters = [
   {
@@ -32,6 +33,12 @@ export const insightClusters = [
     name: 'Industry Applications',
     description:
       'Where agentic systems are already running critical infrastructure — aviation, utilities, and public safety.',
+  },
+  {
+    id: 'security',
+    name: 'AI Security & CyberShield',
+    description:
+      'Agentic threat defense, AI SOC automation, explainable detections, and continuous compliance evidence.',
   },
 ];
 
@@ -1211,8 +1218,13 @@ const baseInsightArticles = [
   },
 ];
 
-// Part 2 (comparison, governance, glossary, voice, industry) lives in its own module.
-export const insightArticles = [...baseInsightArticles, ...additionalInsightArticles];
+// Part 2 (comparison, governance, glossary, voice, industry) and the security
+// set (CyberShield) live in their own modules.
+export const insightArticles = [
+  ...baseInsightArticles,
+  ...additionalInsightArticles,
+  ...securityInsightArticles,
+];
 
 export function getInsightBySlug(slug) {
   return insightArticles.find((a) => a.slug === slug) || null;

@@ -208,11 +208,11 @@ export const seoPages = {
   },
   CyberShield: {
     pageName: 'CyberShield',
-    title: 'CyberShield — AI-Driven Cybersecurity & Threat Defense',
-    description: 'Enterprise-grade AI cybersecurity platform with multi-agent orchestration, graph-native attack-path analytics, explainable AI, and continuous compliance mapping.',
+    title: 'CyberShield — AI Cybersecurity Platform & Autonomous Threat Defense',
+    description: 'AI cybersecurity platform with multi-agent threat detection, sub-minute containment, explainable AI, and continuous NIST, ISO 27001, SOC 2 and GDPR mapping.',
     url: '/CyberShield',
     category: 'product',
-    keywords: ['CyberShield', 'AI cybersecurity', 'threat defense', 'multi-agent AI security', 'SOC automation', 'explainable AI', 'compliance mapping', 'AI SOC', 'agentic security', 'attack-path analytics', 'security operations center', 'autonomous threat defense']
+    keywords: ['CyberShield', 'AI cybersecurity platform', 'AI cybersecurity', 'threat defense', 'multi-agent AI security', 'SOC automation', 'AI SOC automation', 'explainable AI security', 'compliance automation', 'compliance mapping', 'agentic security', 'attack-path analytics', 'security operations center', 'autonomous threat defense', 'cybershield vs siem']
   },
   AboutUs: {
     pageName: 'AboutUs',
