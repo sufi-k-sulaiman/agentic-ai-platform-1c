@@ -75,6 +75,54 @@ export default function CyberShield() {
           }}
           faq={faqs}
           webPage={{ lastReviewed: '2026-12-01' }}
+          breadcrumbs={[
+            { name: 'Home', url: '/' },
+            { name: 'CyberShield', url: '/CyberShield' },
+          ]}
+          speakable={{ cssSelectors: ['h1'] }}
+          schemas={[
+            {
+              '@context': 'https://schema.org',
+              '@type': 'SoftwareApplication',
+              name: 'CyberShield',
+              applicationCategory: 'SecurityApplication',
+              applicationSubCategory: 'AI Cybersecurity Platform',
+              operatingSystem: 'Cloud',
+              description:
+                'Multi-agent AI threat-defense platform for autonomous detection, containment, and continuous compliance mapping across NIST, ISO/IEC 27001, SOC 2, and GDPR.',
+              url: 'https://1cplatform.com/CyberShield',
+              publisher: {
+                '@type': 'Organization',
+                name: '1C Platform',
+                url: 'https://1cplatform.com',
+              },
+              featureList: [
+                'Multi-agent threat detection and incident response',
+                'Graph-native attack-path analytics',
+                'Explainable detections with SHAP and LIME',
+                'Human-in-the-loop containment approval',
+                'Continuous NIST, ISO/IEC 27001, SOC 2 and GDPR mapping',
+              ],
+            },
+            {
+              '@context': 'https://schema.org',
+              '@type': 'ItemList',
+              name: 'CyberShield security guides',
+              itemListElement: [
+                { name: 'CyberShield vs SIEM', url: '/insights/cybershield-vs-siem' },
+                { name: 'Agentic Security Explained', url: '/insights/agentic-security-autonomous-threat-defense' },
+                { name: 'AI SOC Automation', url: '/insights/ai-soc-automation' },
+                { name: 'Explainable AI in Security', url: '/insights/explainable-ai-security' },
+                { name: 'Zero Trust and Agentic AI', url: '/insights/zero-trust-agentic-ai' },
+                { name: 'AI Security Monitoring Metrics', url: '/insights/ai-security-monitoring-metrics' },
+              ].map((item, idx) => ({
+                '@type': 'ListItem',
+                position: idx + 1,
+                name: item.name,
+                url: `https://1cplatform.com${item.url}`,
+              })),
+            },
+          ]}
         />
 
         <BreadcrumbNav items={[{ label: 'CyberShield' }]} />
@@ -173,12 +221,14 @@ export default function CyberShield() {
               How AI-native security compares to a SIEM, where autonomy has to stop, and what
               auditors ask for.
             </p>
-            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {[
                 { label: 'CyberShield vs SIEM', href: '/insights/cybershield-vs-siem' },
                 { label: 'Agentic Security Explained', href: '/insights/agentic-security-autonomous-threat-defense' },
                 { label: 'AI SOC Automation', href: '/insights/ai-soc-automation' },
                 { label: 'Explainable AI in Security', href: '/insights/explainable-ai-security' },
+                { label: 'Zero Trust and Agentic AI', href: '/insights/zero-trust-agentic-ai' },
+                { label: 'AI Security Monitoring Metrics', href: '/insights/ai-security-monitoring-metrics' },
               ].map((item) => (
                 <Link
                   key={item.href}

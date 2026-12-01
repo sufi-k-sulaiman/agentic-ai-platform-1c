@@ -381,4 +381,191 @@ export const securityInsightArticles = [
       { label: 'CyberShield vs SIEM', url: '/insights/cybershield-vs-siem' },
     ],
   },
+  {
+    slug: 'zero-trust-agentic-ai',
+    title: 'Zero Trust and Agentic AI: Continuous Verification for Autonomous Security',
+    description:
+      'Zero trust was written for people and services. Autonomous agents break two of its assumptions — here is how to keep continuous verification working when the actor is software that reasons.',
+    cluster: 'security',
+    keywords: [
+      'zero trust ai',
+      'agentic zero trust',
+      'continuous verification',
+      'identity centric security',
+      'ai agent permissions',
+      'least privilege automation',
+    ],
+    author: 'Dr. Sarah Kim',
+    date: '2026-12-01',
+    readTime: '7 min read',
+    image: SHIELD_IMG,
+    imageAlt: 'Layered security perimeter visualisation on a dark background',
+    lede:
+      'Zero trust says never trust, always verify. Agents make that harder, because the actor asking for access is software that can compose its own request.',
+    takeaways: [
+      'Agents need their own identity and short-lived credentials — never a shared service account.',
+      'Verification has to happen per action, not per session, because one session can span many intents.',
+      'Agent-to-agent calls are east-west traffic and deserve the same policy as user access.',
+    ],
+    sections: [
+      {
+        h: 'Two assumptions agents break',
+        p: [
+          'Classic zero trust was designed around a stable actor: a person with an identity, or a service with a fixed role. Policy was evaluated at the edge, and the session that followed was treated as a unit. Both assumptions weaken when the actor is an autonomous agent.',
+          'First, the agent\'s intent changes mid-session. A single task may read telemetry, call a ticketing API, and then attempt a containment action. A session-scoped grant issued for reading is now covering a write. Second, agents call other agents, so the interesting traffic is no longer north-south — it is inside the mesh, where perimeter controls never looked.',
+        ],
+      },
+      {
+        h: 'Give the agent an identity, not a password',
+        p: [
+          'The most common failure in early agent deployments is a shared service account with broad standing permissions, because it was the fastest way to make the integration work. It is also the exact pattern zero trust exists to eliminate: one leaked credential, and the blast radius is everything the account could reach.',
+          'Each agent should have its own identity, credentials scoped to the tools it actually needs, short expiry, and a record of every action taken under that identity. In CyberShield, the six agents hold separate tool permissions and never reuse credentials across the mesh, so a compromised agent cannot borrow another\'s authority.',
+        ],
+        bullets: [
+          'Per-agent identity with scoped tool permissions',
+          'Short-lived credentials issued per task, not stored',
+          'No shared service accounts, no credential reuse across agents',
+          'Every action attributable to a specific agent and a specific approval',
+        ],
+      },
+      {
+        h: 'Verify per action, not per session',
+        p: [
+          'Policy evaluation belongs at the moment of the action: who is acting, on what resource, for what purpose, with which approval. That is more checks, but each one is cheap, and it is the only way to keep a reasoning agent inside a boundary it cannot argue its way out of.',
+          'The practical test is simple. If you cannot answer "which agent did this, under whose approval, and was that action in scope" for any action in the last thirty days, the boundary is not real.',
+        ],
+        bullets: [
+          'Action-level authorisation with resource and intent in the request',
+          'Step limits and rate limits per agent per incident',
+          'Automatic rollback for bounded containment actions',
+          'Immutable decision log written before the action executes',
+        ],
+      },
+      {
+        h: 'Treat the mesh as east-west traffic',
+        p: [
+          'Agent-to-agent communication is where a compromised or misled agent does the most damage, because the receiving agent is inclined to trust a peer. Policy should apply anyway: which agent may message which, about what, with what authority to act on the result.',
+          'That is also the control that contains prompt injection through telemetry. If an attacker can put text into a log line or an email body, the defence is not a better filter — it is an agent that cannot escalate beyond its own permissions no matter what the text says.',
+        ],
+      },
+      {
+        h: 'What to measure',
+        p: [
+          'Track standing permissions granted to agents (the number should fall), the share of agent actions that were action-level authorised, mean time to revoke a compromised agent identity, and the count of actions blocked by policy rather than by human review. The last one tells you whether the boundary is doing work or just being documented.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Does zero trust apply to AI agents?',
+        a: 'Yes, and more strictly. Agents act autonomously across tools, so each action needs its own identity, scoped permission, and approval record rather than a session-wide grant.',
+      },
+      {
+        q: 'What is the biggest zero trust mistake with agents?',
+        a: 'Giving every agent a shared service account with broad standing permissions. It removes the audit trail and turns one leaked credential into full access.',
+      },
+      {
+        q: 'How does CyberShield apply zero trust internally?',
+        a: 'Each of the six agents holds separate tool permissions on its own identity, credentials are short-lived, agent-to-agent messages are policy-scoped, and every action is logged with the approving human before it executes.',
+      },
+    ],
+    related: [
+      { label: 'CyberShield', url: '/CyberShield' },
+      { label: 'Agentic Security Explained', url: '/insights/agentic-security-autonomous-threat-defense' },
+      { label: 'AI SOC Automation', url: '/insights/ai-soc-automation' },
+    ],
+  },
+  {
+    slug: 'ai-security-monitoring-metrics',
+    title: 'AI Security Monitoring Metrics: What to Measure and What to Report',
+    description:
+      'The handful of numbers that show whether AI security monitoring is working — and the vanity metrics that hide a failing programme.',
+    cluster: 'security',
+    keywords: [
+      'ai security monitoring metrics',
+      'security kpis',
+      'mttd mttc',
+      'security operations metrics',
+      'ai security reporting board',
+      'detection precision',
+    ],
+    author: 'Dr. Sarah Kim',
+    date: '2026-12-01',
+    readTime: '7 min read',
+    image: DASH_IMG,
+    imageAlt: 'Analytics dashboard showing security operations metrics and trends',
+    lede:
+      'Alert volume is not a metric. It is a symptom. The numbers worth reporting describe how fast you understand an attack and how little damage it does.',
+    takeaways: [
+      'Report detection precision per threat vector — aggregate precision hides the vector that is failing.',
+      'Mean time to contain matters more than mean time to detect; both need baselines taken before deployment.',
+      'Coverage is the honest denominator: an average over 40% of your estate is not a security posture.',
+    ],
+    sections: [
+      {
+        h: 'The four numbers that matter',
+        p: [
+          'Every AI security monitoring programme can be described with four measurements. Mean time to detect: how long from the first observable signal to a raised incident. Mean time to contain: from incident to the threat being unable to act. Detection precision: the share of raised incidents that were real. Coverage: the share of assets and telemetry sources actually being evaluated.',
+          'Taken together they answer the only question a board asks in practice — is the organisation getting faster and more certain, or just busier.',
+        ],
+        bullets: [
+          'MTTD, measured per severity band, in minutes',
+          'MTTC, measured to containment rather than to ticket closure',
+          'Precision per threat vector, not in aggregate',
+          'Coverage by source class: endpoints, identity, network, cloud, OT',
+        ],
+      },
+      {
+        h: 'Why aggregate precision misleads',
+        p: [
+          'A platform reporting 96% precision across all vectors can still be failing on the one that matters to you. Phishing may be near-perfect while insider behaviour produces most of the noise, and the blended number conceals it. Report per vector, and review the weakest one on a schedule.',
+          'The same applies to severity. If everything is labelled critical, the label has stopped carrying information, and analysts will start discounting it — which is how real criticals get closed as benign.',
+        ],
+      },
+      {
+        h: 'Metrics that look good and mean nothing',
+        p: [
+          'Alerts processed per day, events ingested per second, and dashboards built are activity metrics. They rise when the environment gets noisier, which is not the same as getting safer. Rules deployed is worse: it measures authoring effort, not detection quality.',
+          'The one vanity metric worth watching is analyst hours saved, and only if it is measured rather than estimated — compare time-on-task before and after, on the same incident classes.',
+        ],
+        bullets: [
+          'Avoid: alerts per day, events ingested, rules deployed, dashboards built',
+          'Prefer: reopen rate, escalation rate, analyst hours measured on fixed incident classes',
+          'Watch: policy-blocked actions and rollback count — evidence the boundary is real',
+        ],
+      },
+      {
+        h: 'What to report, and to whom',
+        p: [
+          'The SOC needs per-vector precision, coverage gaps, and the top recurring root causes. The CISO needs MTTC trend, coverage, and the incidents that required human approval of a critical action. The board needs three sentences: how fast we contain, how much of the estate is covered, and what changed this quarter.',
+          'Compliance is a separate audience again. There, the metric is not speed but evidence completeness: what share of incidents produced an audit-ready record mapped to NIST, ISO/IEC 27001, SOC 2, or GDPR controls. That number should be 100%, and if it is not, it is a finding.',
+        ],
+      },
+      {
+        h: 'Instrument before you deploy',
+        p: [
+          'Capture MTTD, MTTC, and precision for a full quarter before any AI monitoring goes live. Without that baseline, every later improvement is an assertion. With it, the first quarterly review is a comparison rather than an argument.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'What is a good mean time to contain?',
+        a: 'It depends on the environment, so the useful measure is your own trend. For reference, CyberShield targets under 60 seconds from detection to staged containment for the threat classes it covers, with human approval required for critical infrastructure actions.',
+      },
+      {
+        q: 'How should AI security monitoring be reported to the board?',
+        a: 'Three figures and one narrative: mean time to contain, estate coverage, incidents requiring critical-action approval, and what changed this quarter. Alert counts and rules deployed do not belong in a board pack.',
+      },
+      {
+        q: 'Why report detection precision per threat vector?',
+        a: 'Aggregate precision lets a strong vector hide a failing one. Per-vector reporting shows exactly where analyst trust is being spent, and where detection needs work.',
+      },
+    ],
+    related: [
+      { label: 'CyberShield', url: '/CyberShield' },
+      { label: 'AI SOC Automation', url: '/insights/ai-soc-automation' },
+      { label: 'Explainable AI in Security', url: '/insights/explainable-ai-security' },
+    ],
+  },
 ];
