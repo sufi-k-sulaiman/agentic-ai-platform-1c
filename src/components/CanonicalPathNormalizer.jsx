@@ -18,7 +18,13 @@ const EXTRA_PAGES = [
   'Insights',
 ];
 
-const canonicalByLegacyPath = (() => {
+// Built lazily: PAGES lives in pages.config, which imports Layout, which renders
+// this component. Reading PAGES at module scope would hit it before it is
+// initialised and crash the whole bundle on load.
+let canonicalByLegacyPath = null;
+
+const getCanonicalMap = () => {
+  if (canonicalByLegacyPath) return canonicalByLegacyPath;
   const map = {};
   const names = new Set([...Object.keys(PAGES || {}), ...EXTRA_PAGES]);
   names.forEach((name) => {
@@ -29,14 +35,15 @@ const canonicalByLegacyPath = (() => {
     }
     map[`/${name}`.toLowerCase()] = `/${slug}`;
   });
+  canonicalByLegacyPath = map;
   return map;
-})();
+};
 
 export default function CanonicalPathNormalizer() {
   const { pathname, search, hash } = useLocation();
 
   useEffect(() => {
-    const canonical = canonicalByLegacyPath[pathname.toLowerCase()];
+    const canonical = getCanonicalMap()[pathname.toLowerCase()];
     if (!canonical || canonical === pathname) return;
     window.history.replaceState(window.history.state, '', `${canonical}${search}${hash}`);
   }, [pathname, search, hash]);
