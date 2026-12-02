@@ -19,7 +19,7 @@ import AuthorSufiKhanSulaiman from '@/pages/AuthorSufiKhanSulaiman';
 import Insights from '@/pages/Insights';
 import InsightArticle from '@/pages/InsightArticle';
 import { helpArticles } from '@/lib/helpArticles';
-import { pagePath } from '@/lib/slugs';
+import { pagePath, toSlug } from '@/lib/slugs';
 
 const { Pages, Layout, mainPage } = pagesConfig;
 const mainPageKey = mainPage ?? Object.keys(Pages)[0];
@@ -87,6 +87,23 @@ const AuthenticatedApp = () => {
           />
         );
       })}
+      {/* Legacy flat slugs (/blog-agentic-ai-architecture) permanently redirect to the
+          canonical nested path (/blog/agentic-ai-architecture) instead of 404ing. */}
+      {(() => {
+        const canonicalPaths = new Set(Object.keys(Pages).map((name) => pagePath(name)));
+        return Object.keys(Pages).map((name) => {
+          const flat = toSlug(name);
+          const canonical = pagePath(name);
+          if (!flat || flat === canonical || canonicalPaths.has(flat)) return null;
+          return (
+            <Route
+              key={`legacy-${name}`}
+              path={`/${flat}`}
+              element={<Navigate to={`/${canonical}`} replace />}
+            />
+          );
+        });
+      })()}
       <Route path="/ai-automation" element={
         <LayoutWrapper currentPageName="AIAutomation">
           <AIAutomation />
