@@ -19,6 +19,7 @@ import AuthorSufiKhanSulaiman from '@/pages/AuthorSufiKhanSulaiman';
 import Insights from '@/pages/Insights';
 import InsightArticle from '@/pages/InsightArticle';
 import { helpArticles } from '@/lib/helpArticles';
+import { pagePath } from '@/lib/slugs';
 
 const { Pages, Layout, mainPage } = pagesConfig;
 const mainPageKey = mainPage ?? Object.keys(Pages)[0];
@@ -70,6 +71,22 @@ const AuthenticatedApp = () => {
           }
         />
       ))}
+      {/* Canonical lowercase, hyphenated routes for every registered page */}
+      {Object.entries(Pages).map(([name, Page]) => {
+        const slug = pagePath(name);
+        if (!slug) return null;
+        return (
+          <Route
+            key={`slug-${name}`}
+            path={`/${slug}`}
+            element={
+              <LayoutWrapper currentPageName={name}>
+                <Page />
+              </LayoutWrapper>
+            }
+          />
+        );
+      })}
       <Route path="/ai-automation" element={
         <LayoutWrapper currentPageName="AIAutomation">
           <AIAutomation />
@@ -91,6 +108,21 @@ const AuthenticatedApp = () => {
         </LayoutWrapper>
       } />
       <Route path="/BlogTechTrendsEnterpriseAI" element={
+        <LayoutWrapper currentPageName="BlogTechTrendsEnterpriseAI">
+          <BlogTechTrendsEnterpriseAI />
+        </LayoutWrapper>
+      } />
+      <Route path="/blog/ecommerce-ai-automation" element={
+        <LayoutWrapper currentPageName="BlogEcommerceAIAutomation">
+          <BlogEcommerceAIAutomation />
+        </LayoutWrapper>
+      } />
+      <Route path="/blog/digital-commerce-strategy" element={
+        <LayoutWrapper currentPageName="BlogDigitalCommerceStrategy">
+          <BlogDigitalCommerceStrategy />
+        </LayoutWrapper>
+      } />
+      <Route path="/blog/tech-trends-enterprise-ai" element={
         <LayoutWrapper currentPageName="BlogTechTrendsEnterpriseAI">
           <BlogTechTrendsEnterpriseAI />
         </LayoutWrapper>

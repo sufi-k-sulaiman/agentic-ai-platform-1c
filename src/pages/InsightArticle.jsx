@@ -5,6 +5,7 @@ import PageMeta from '@/components/PageMeta';
 import FAQSection from '@/components/seo/FAQSection';
 import ArticleSections from '@/components/insights/ArticleSections';
 import InsightCard from '@/components/insights/InsightCard';
+import { slugifyPath } from '@/lib/slugs';
 import {
   getInsightBySlug,
   getRelatedInsights,
@@ -133,7 +134,7 @@ export default function InsightArticle() {
             {article.related.map((link) => (
               <Link
                 key={link.url}
-                to={link.url}
+                to={slugifyPath(link.url)}
                 className="group flex items-center justify-between gap-2 px-4 py-3 rounded-xl border border-gray-200 hover:border-[#003DA5] hover:bg-[#003DA5]/5 transition-colors"
               >
                 <span className="text-sm font-semibold text-gray-800 group-hover:text-[#003DA5]">

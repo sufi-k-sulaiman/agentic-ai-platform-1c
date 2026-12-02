@@ -1,15 +1,33 @@
 import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
-import { seoPages } from '@/lib/seoConfig';
+import { PAGES } from '@/pages.config';
+import { pagePath } from '@/lib/slugs';
 
 /**
- * Collapses case-variant duplicates of the same page (/cities vs /Cities) onto
- * the registry's canonical casing, so search engines see one URL per page.
+ * Collapses every legacy or differently-cased URL onto the canonical
+ * lowercase, hyphenated one (/CyberShield and /cyber-shield both resolve to
+ * /cyber-shield), so search engines see a single URL per page.
  */
-const canonicalByLowerPath = (() => {
+const EXTRA_PAGES = [
+  'AIAutomation',
+  'Top100Questions',
+  'BlogEcommerceAIAutomation',
+  'BlogDigitalCommerceStrategy',
+  'BlogTechTrendsEnterpriseAI',
+  'AuthorSufiKhanSulaiman',
+  'Insights',
+];
+
+const canonicalByLegacyPath = (() => {
   const map = {};
-  Object.values(seoPages).forEach((page) => {
-    if (page?.url) map[page.url.toLowerCase()] = page.url;
+  const names = new Set([...Object.keys(PAGES || {}), ...EXTRA_PAGES]);
+  names.forEach((name) => {
+    const slug = pagePath(name);
+    if (!slug) {
+      map['/home'] = '/';
+      return;
+    }
+    map[`/${name}`.toLowerCase()] = `/${slug}`;
   });
   return map;
 })();
@@ -18,7 +36,7 @@ export default function CanonicalPathNormalizer() {
   const { pathname, search, hash } = useLocation();
 
   useEffect(() => {
-    const canonical = canonicalByLowerPath[pathname.toLowerCase()];
+    const canonical = canonicalByLegacyPath[pathname.toLowerCase()];
     if (!canonical || canonical === pathname) return;
     window.history.replaceState(window.history.state, '', `${canonical}${search}${hash}`);
   }, [pathname, search, hash]);

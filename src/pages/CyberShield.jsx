@@ -199,13 +199,13 @@ export default function CyberShield() {
             </p>
             <div className="mt-8 flex flex-col sm:flex-row gap-3 justify-center">
               <Button asChild size="lg" className="bg-[#FFB605] hover:bg-[#E6A200] text-black font-semibold">
-                <Link to="/Contact">
+                <Link to="/contact">
                   Book a Demo
                   <ArrowRight className="w-4 h-4 ml-2" />
                 </Link>
               </Button>
               <Button asChild size="lg" variant="outline" className="border-[#FFFFF4]/40 text-[#FFFFF4] bg-transparent hover:bg-[#FFFFF4]/10 hover:text-[#FFFFF4]">
-                <Link to="/Cyber">Explore Trust &amp; Compliance</Link>
+                <Link to="/security">Explore Trust &amp; Compliance</Link>
               </Button>
             </div>
           </div>

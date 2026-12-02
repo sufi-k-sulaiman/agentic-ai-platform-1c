@@ -56,7 +56,7 @@ export default function CyberShieldHero() {
 
             <div className="mt-9 flex flex-col sm:flex-row gap-3">
               <Button asChild size="lg" className="bg-[#003DA5] hover:bg-[#001B4D] text-[#FFFFF4] font-semibold">
-                <Link to="/Contact">
+                <Link to="/contact">
                   Book a Security Demo
                   <ArrowRight className="w-4 h-4 ml-2" />
                 </Link>
@@ -67,7 +67,7 @@ export default function CyberShieldHero() {
                 variant="outline"
                 className="border-[#003DA5]/25 text-[#003DA5] bg-white hover:bg-[#FFFFF4] hover:text-[#003DA5]"
               >
-                <Link to="/AgenticAI">Explore the Agentic AI Platform</Link>
+                <Link to="/agentic-ai">Explore the Agentic AI Platform</Link>
               </Button>
             </div>
 

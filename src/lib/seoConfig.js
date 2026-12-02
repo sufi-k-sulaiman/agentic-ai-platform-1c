@@ -6,6 +6,8 @@
  * to the relevant pages across the site.
  */
 
+import { pagePath } from '@/lib/slugs';
+
 export const SITE_URL = 'https://1cplatform.com';
 export const SITE_NAME = '1C Platform';
 export const SITE_DESCRIPTION = 'Agentic AI platform delivering autonomous AI agents, ERP, CRM, and intelligent automation for 500+ enterprises.';
@@ -500,7 +502,10 @@ export const seoPages = {
  * Get SEO config for a page by its pageName key
  */
 export function getSeoPage(pageName) {
-  return seoPages[pageName] || null;
+  const page = seoPages[pageName];
+  if (!page) return null;
+  // Links always point at the canonical lowercase, hyphenated URL.
+  return { ...page, url: '/' + pagePath(page.pageName) };
 }
 
 /**
@@ -509,7 +514,8 @@ export function getSeoPage(pageName) {
 export function getRelatedPages(currentPageName, category, limit = 4) {
   return Object.values(seoPages)
     .filter(p => p.pageName !== currentPageName && p.category === category)
-    .slice(0, limit);
+    .slice(0, limit)
+    .map(p => ({ ...p, url: '/' + pagePath(p.pageName) }));
 }
 
 /**
@@ -518,7 +524,8 @@ export function getRelatedPages(currentPageName, category, limit = 4) {
 export function getCrossCategoryPages(currentPageName, categories, limit = 4) {
   return Object.values(seoPages)
     .filter(p => p.pageName !== currentPageName && categories.includes(p.category))
-    .slice(0, limit);
+    .slice(0, limit)
+    .map(p => ({ ...p, url: '/' + pagePath(p.pageName) }));
 }
 
 /**
@@ -532,7 +539,7 @@ export function getKeywordIndex() {
   _keywordIndex = [];
   for (const page of Object.values(seoPages)) {
     for (const keyword of page.keywords) {
-      _keywordIndex.push({ keyword: keyword.toLowerCase(), pageName: page.pageName, url: page.url, title: page.title });
+      _keywordIndex.push({ keyword: keyword.toLowerCase(), pageName: page.pageName, url: '/' + pagePath(page.pageName), title: page.title });
     }
   }
   // Sort by keyword length descending so longer matches win

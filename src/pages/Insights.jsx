@@ -88,14 +88,14 @@ export default function Insights() {
           </p>
           <div className="flex flex-wrap gap-4 justify-center">
             <Link
-              to="/ContactUs"
+              to="/contact-us"
               className="inline-flex items-center gap-2 bg-white text-[#003DA5] font-semibold px-6 py-3 rounded-full hover:bg-gray-100 transition-colors"
             >
               Book an assessment
               <ArrowRight className="w-4 h-4" />
             </Link>
             <Link
-              to="/DataCenters"
+              to="/data-centers"
               className="inline-flex items-center gap-2 border border-white/40 text-white font-semibold px-6 py-3 rounded-full hover:bg-white/10 transition-colors"
             >
               Data center solutions

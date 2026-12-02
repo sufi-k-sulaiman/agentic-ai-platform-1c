@@ -1,5 +1,6 @@
 import { Helmet } from 'react-helmet-async';
-import { SITE_NAME, SITE_URL, seoPages } from '@/lib/seoConfig';
+import { SITE_NAME, SITE_URL, SITE_DESCRIPTION, seoPages } from '@/lib/seoConfig';
+import { pagePath, slugifyPath } from '@/lib/slugs';
 import { getBlogFAQs } from '@/lib/blogFAQs';
 
 /**
@@ -62,13 +63,19 @@ export default function PageMeta({
   // Resolve the canonical to this page's real route. Routes are PascalCase page names;
   // many pages pass a lowercase/kebab `url`, which would canonicalize to a URL that 404s.
   const normalizePath = (p) => (p || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+  const matchedPage = (url && url !== '/')
+    ? Object.values(seoPages).find(
+        (p) => normalizePath(p.pageName) === normalizePath(url) || normalizePath(p.url) === normalizePath(url)
+      )
+    : null;
   const canonicalPath = (() => {
     if (!url || url === '/') return '/';
-    const match = Object.values(seoPages).find(
-      (p) => normalizePath(p.pageName) === normalizePath(url) || normalizePath(p.url) === normalizePath(url)
-    );
-    return match ? match.url : url;
+    // Canonical URLs are always lowercase and hyphenated.
+    if (matchedPage) return '/' + pagePath(matchedPage.pageName);
+    return slugifyPath(url);
   })();
+  // Each page's own summary wins; the site tagline is only a last resort.
+  const resolvedDescription = description || matchedPage?.description || SITE_DESCRIPTION;
   const fullUrl = `${siteUrl}${canonicalPath}`;
   const ogImage = (image && !image.includes('unsplash.com')) ? image : 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/user_68fe34ce85471ea8927c980f/01840dc23_1C-logo.png';
   const robotsContent = noIndex
@@ -84,7 +91,7 @@ export default function PageMeta({
           '@type': 'ListItem',
           position: idx + 1,
           name: item.name,
-          item: `${siteUrl}${item.url}`,
+          item: `${siteUrl}${slugifyPath(item.url)}`,
         })),
       }
     : {
@@ -430,14 +437,14 @@ export default function PageMeta({
   return (
     <Helmet>
       <title>{fullTitle}</title>
-      <meta name="description" content={description} />
+      <meta name="description" content={resolvedDescription} />
       <meta name="keywords" content={keywords.join(', ')} />
       <meta name="robots" content={robotsContent} />
 
       {/* Open Graph */}
       <meta property="og:type" content={article ? 'article' : 'website'} />
       <meta property="og:title" content={fullTitle} />
-      <meta property="og:description" content={description} />
+      <meta property="og:description" content={resolvedDescription} />
       <meta property="og:url" content={fullUrl} />
       <meta property="og:image" content={ogImage} />
       <meta property="og:image:alt" content={image ? title : '1C Platform - Agentic AI for Enterprise'} />
@@ -452,7 +459,7 @@ export default function PageMeta({
       {/* Twitter */}
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content={fullTitle} />
-      <meta name="twitter:description" content={description} />
+      <meta name="twitter:description" content={resolvedDescription} />
       <meta name="twitter:image" content={ogImage} />
 
       {/* Canonical URL */}
