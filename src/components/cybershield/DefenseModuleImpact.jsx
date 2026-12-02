@@ -3,7 +3,7 @@ import { ShieldCheck } from 'lucide-react';
 import ModuleBanner from './ModuleBanner';
 import IssuesPanel from './IssuesPanel';
 import ModuleDeepDive from './ModuleDeepDive';
-import { moduleFour } from './defenseModules';
+import { moduleFour } from './defenseModuleData';
 import { deepDiveFour } from './moduleDeepDives';
 
 export default function DefenseModuleImpact() {

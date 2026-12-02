@@ -4,7 +4,7 @@ import { AlertTriangle, FileCheck2 } from 'lucide-react';
 import ModuleBanner from './ModuleBanner';
 import FeaturePanel from './FeaturePanel';
 import ModuleDeepDive from './ModuleDeepDive';
-import { moduleThree } from './defenseModules';
+import { moduleThree } from './defenseModuleData';
 import { deepDiveThree } from './moduleDeepDives';
 
 export default function DefenseModuleAppSec() {

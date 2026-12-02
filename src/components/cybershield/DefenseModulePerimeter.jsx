@@ -4,7 +4,7 @@ import ModuleBanner from './ModuleBanner';
 import IssuesPanel from './IssuesPanel';
 import FeaturePanel from './FeaturePanel';
 import ModuleDeepDive from './ModuleDeepDive';
-import { moduleOne } from './defenseModules';
+import { moduleOne } from './defenseModuleData';
 import { deepDiveOne } from './moduleDeepDives';
 
 export default function DefenseModulePerimeter() {

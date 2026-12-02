@@ -2,7 +2,7 @@ import React from 'react';
 import { AlertTriangle, ArrowRight } from 'lucide-react';
 import ModuleBanner from './ModuleBanner';
 import ModuleDeepDive from './ModuleDeepDive';
-import { moduleTwo } from './defenseModules';
+import { moduleTwo } from './defenseModuleData';
 import { deepDiveTwo } from './moduleDeepDives';
 
 export default function DefenseModuleDomain() {

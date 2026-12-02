@@ -1,6 +1,6 @@
 import React from 'react';
 import { Table2, ArrowRight } from 'lucide-react';
-import { portfolioMatrix } from './defenseModules';
+import { portfolioMatrix } from './defenseModuleData';
 
 export default function PortfolioMatrix() {
   return (
