@@ -5,7 +5,6 @@
   <url><loc>https://1cplatform.com/EnterpriseSuite</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://1cplatform.com/CloudPlatform</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://1cplatform.com/DeveloperTools</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://1cplatform.com/Cyber</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://1cplatform.com/CyberShield</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://1cplatform.com/AIOverview</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://1cplatform.com/Pricing</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -231,21 +230,20 @@
   <url><loc>https://1cplatform.com/DocWorkflowAutomation</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://1cplatform.com/AccountBillingGuide</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://1cplatform.com/TechnicalSupportGuide</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://1cplatform.com/SupportArticle1</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://1cplatform.com/SupportArticle2</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://1cplatform.com/SupportArticle3</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://1cplatform.com/SupportArticle4</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://1cplatform.com/SupportArticle5</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://1cplatform.com/SupportArticle6</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://1cplatform.com/SupportArticle7</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://1cplatform.com/SupportArticle8</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://1cplatform.com/SupportArticle9</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://1cplatform.com/SupportArticle10</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://1cplatform.com/help/creating-your-first-ai-agent</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://1cplatform.com/help/api-authentication-guide</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://1cplatform.com/help/understanding-rate-limits</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://1cplatform.com/help/troubleshooting-common-errors</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://1cplatform.com/help/best-practices-for-production</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://1cplatform.com/help/integrating-with-third-party-services</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://1cplatform.com/help/monitoring-agent-performance</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://1cplatform.com/help/managing-your-subscription</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://1cplatform.com/help/team-management-and-permissions</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://1cplatform.com/help/data-security-and-compliance</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://1cplatform.com/JobApplication</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://1cplatform.com/Rewards</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://1cplatform.com/Privacy</loc><lastmod>2026-11-11</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
   <url><loc>https://1cplatform.com/Terms</loc><lastmod>2026-11-11</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://1cplatform.com/Cookies</loc><lastmod>2026-11-11</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
   <url><loc>https://1cplatform.com/insights</loc><lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://1cplatform.com/insights/ai-data-center-operations-software</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://1cplatform.com/insights/ai-data-center-monitoring-software</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>

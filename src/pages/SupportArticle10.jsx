@@ -13,7 +13,7 @@ export default function SupportArticle10() {
       <PageMeta
         title="Data Security and Compliance"
         description="Understanding how 1cPlatform protects your data with encryption, access controls, and compliance with GDPR, SOC 2, and global security standards."
-        url="/SupportArticle10"
+        url="/help/data-security-and-compliance"
         keywords={['data security', 'compliance', 'security standards', 'data protection', 'GDPR', 'SOC 2', 'encryption', 'data privacy']}
         article={{ datePublished: '2025-12-14', section: 'Security', tags: ['data security','compliance','security standards','data protection','GDPR','SOC 2','encryption','data privacy'] }}
       />

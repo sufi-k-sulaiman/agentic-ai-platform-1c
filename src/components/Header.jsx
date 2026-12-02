@@ -71,7 +71,7 @@ const navItems = [
       { label: 'Courses & Learning', description: 'All courses & paths', href: createPageUrl('Courses') },
       { label: 'Certifications', description: 'Get certified', href: createPageUrl('ProfessionalCertifications') },
       { label: 'System Status', description: 'Platform health', href: createPageUrl('Status') },
-      { label: 'Cyber', description: 'Trust & safety', href: createPageUrl('Cyber') },
+      { label: 'Security & Trust', description: 'Compliance & data protection', href: createPageUrl('Security') },
     ]
   },
 ];

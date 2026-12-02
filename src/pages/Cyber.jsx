@@ -67,7 +67,8 @@ export default function Cyber() {
       <PageMeta 
         title="Security"
         description="Enterprise-grade cybersecurity with SOC 2, ISO 27001, GDPR, and HIPAA compliance. AES-256 encryption, zero-knowledge architecture, and 24/7 threat detection."
-        url="/cyber"
+        url="/Cyber"
+        noIndex
         keywords={['security', 'compliance', 'SOC 2', 'ISO 27001', 'GDPR', 'data protection', 'encryption']}
         image="https://images.unsplash.com/photo-1563206157-b3e1599f7397?w=1200&h=630&fit=crop"
         faq={[

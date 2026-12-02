@@ -13,7 +13,7 @@ export default function SupportArticle7() {
       <PageMeta
         title="Monitoring Agent Performance"
         description="Learn how to track, analyze, and optimize your AI agent performance using 1cPlatform's built-in analytics dashboard and monitoring tools."
-        url="/SupportArticle7"
+        url="/help/monitoring-agent-performance"
         keywords={['agent performance', 'AI analytics', 'monitoring AI agents', 'performance metrics', 'agent optimization', 'AI monitoring']}
         article={{ datePublished: '2025-12-14', section: 'Analytics', tags: ['agent performance','AI analytics','monitoring AI agents','performance metrics','agent optimization','AI monitoring'] }}
       />

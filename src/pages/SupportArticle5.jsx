@@ -13,7 +13,7 @@ export default function SupportArticle5() {
       <PageMeta
         title="Best Practices for Production"
         description="Essential best practices for deploying and maintaining AI agents in production environments with reliability, monitoring, and scaling guidance."
-        url="/SupportArticle5"
+        url="/help/best-practices-for-production"
         keywords={['production best practices', 'AI deployment', 'production AI', 'deployment strategies', 'AI agent maintenance', 'scaling AI']}
         article={{ datePublished: '2025-12-14', section: 'Best Practices', tags: ['production best practices','AI deployment','production AI','deployment strategies','AI agent maintenance','scaling AI'] }}
       />

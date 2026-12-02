@@ -148,7 +148,7 @@ export default function Security() {
           </div>
         </div>
       </section>
-      <RelatedContent currentPage="Security" manualPages={['Cyber', 'BlogAgenticAISecurity', 'BlogAgenticAISecurityPrivacy', 'BlogSecurityComplianceAI']} title="Related Resources" />
+      <RelatedContent currentPage="Security" manualPages={['CyberShield', 'BlogAgenticAISecurity', 'BlogAgenticAISecurityPrivacy', 'BlogSecurityComplianceAI']} title="Related Resources" />
     </div>
   );
 }

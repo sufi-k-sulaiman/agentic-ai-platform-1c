@@ -13,7 +13,7 @@ export default function SupportArticle9() {
       <PageMeta
         title="Team Management and Permissions"
         description="Learn how to invite team members, manage role-based permissions, and collaborate effectively on 1cPlatform projects and agents."
-        url="/SupportArticle9"
+        url="/help/team-management-and-permissions"
         keywords={['team management', 'permissions', 'user roles', 'collaboration', 'team access control', 'invite users', 'RBAC']}
         article={{ datePublished: '2025-12-14', section: 'Collaboration', tags: ['team management','permissions','user roles','collaboration','team access control','invite users','RBAC'] }}
       />

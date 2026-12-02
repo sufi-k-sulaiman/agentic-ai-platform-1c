@@ -56,7 +56,8 @@ export default function Cookies() {
       <PageMeta 
         title="Cookie Policy"
         description="1cPlatform Cookie Policy. Learn how we use cookies and similar technologies."
-        url="/cookies"
+        url="/Cookies"
+        noIndex
       />
             <InternalLinker currentPage="Cookies">
       <div className="min-h-screen bg-white">

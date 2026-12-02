@@ -13,7 +13,7 @@ export default function SupportArticle2() {
       <PageMeta
         title="API Authentication Guide"
         description="Learn how to securely authenticate your API requests to 1cPlatform using API keys, OAuth 2.0, and JWT tokens with security best practices."
-        url="/SupportArticle2"
+        url="/help/api-authentication-guide"
         keywords={['API authentication', 'API keys', 'OAuth 2.0', 'JWT tokens', 'secure API requests', 'API security', 'bearer token']}
         article={{ datePublished: '2025-12-14', section: 'Authentication', tags: ['API authentication','API keys','OAuth 2.0','JWT tokens','secure API requests','API security','bearer token'] }}
       />

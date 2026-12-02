@@ -180,7 +180,7 @@ export default function BlogAgenticAISecurity() {
 
           <InlineRelatedGuides
             currentPage="BlogAgenticAISecurity"
-            pages={['BlogAgenticAISecurityPrivacy', 'BlogAgenticAICompliance', 'BlogSecurityComplianceAI', 'Cyber']}
+            pages={['BlogAgenticAISecurityPrivacy', 'BlogAgenticAICompliance', 'BlogSecurityComplianceAI', 'CyberShield']}
           />
 
           <h2 className="text-3xl font-bold text-gray-900 mt-12 mb-6">Securing the Agent Lifecycle</h2>
@@ -237,7 +237,7 @@ export default function BlogAgenticAISecurity() {
             <p className="text-gray-700 mb-6">
               Deploy AI agents with confidence. SOC 2, GDPR, and HIPAA compliant platform with 24/7 monitoring.
             </p>
-            <Link to={createPageUrl('Cyber')}>
+            <Link to={createPageUrl('CyberShield')}>
               <Button className="bg-[#8B2EE5] hover:bg-[#7325C4] text-white">
                 Learn About Our Security
               </Button>

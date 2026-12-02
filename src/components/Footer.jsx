@@ -31,7 +31,7 @@ const footerLinks = {
   support: [
     { label: 'Help Center', href: createPageUrl('HelpCenter') },
     { label: 'Status', href: createPageUrl('Status') },
-    { label: 'Cyber', href: createPageUrl('Cyber') },
+    { label: 'Security & Trust', href: createPageUrl('Security') },
     { label: 'Courses & Learning', href: createPageUrl('Courses') },
   ],
 };

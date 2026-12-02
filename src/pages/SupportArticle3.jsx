@@ -13,7 +13,7 @@ export default function SupportArticle3() {
       <PageMeta
         title="Understanding Rate Limits"
         description="Learn about 1cPlatform's API rate limits, how they work, and best practices for staying within your limits to ensure smooth API usage."
-        url="/SupportArticle3"
+        url="/help/understanding-rate-limits"
         keywords={['API rate limits', 'rate limiting', 'API usage', 'throttling', 'API quotas', 'API limits']}
         article={{ datePublished: '2025-12-14', section: 'API Usage', tags: ['API rate limits','rate limiting','API usage','throttling','API quotas','API limits'] }}
       />

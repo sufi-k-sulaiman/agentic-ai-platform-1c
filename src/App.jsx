@@ -18,6 +18,7 @@ import BlogTechTrendsEnterpriseAI from '@/pages/BlogTechTrendsEnterpriseAI';
 import AuthorSufiKhanSulaiman from '@/pages/AuthorSufiKhanSulaiman';
 import Insights from '@/pages/Insights';
 import InsightArticle from '@/pages/InsightArticle';
+import { helpArticles } from '@/lib/helpArticles';
 
 const { Pages, Layout, mainPage } = pagesConfig;
 const mainPageKey = mainPage ?? Object.keys(Pages)[0];
@@ -114,6 +115,17 @@ const AuthenticatedApp = () => {
           <InsightArticle />
         </LayoutWrapper>
       } />
+      {helpArticles.map(({ slug, pageName, Page }) => (
+        <Route
+          key={slug}
+          path={`/help/${slug}`}
+          element={
+            <LayoutWrapper currentPageName={pageName}>
+              <Page />
+            </LayoutWrapper>
+          }
+        />
+      ))}
       <Route path="/Newsroom" element={<Navigate to="/MediaNewsroom" replace />} />
       <Route path="/NewsletterSignups" element={<Navigate to="/NewsletterSubscribers" replace />} />
       <Route path="*" element={

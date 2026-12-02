@@ -13,7 +13,7 @@ export default function SupportArticle1() {
       <PageMeta
         title="Creating Your First AI Agent"
         description="Get started with 1cPlatform by creating your first AI agent in just a few minutes. This guide walks through the entire process step by step."
-        url="/SupportArticle1"
+        url="/help/creating-your-first-ai-agent"
         keywords={['creating AI agent', 'AI agent setup', '1cPlatform tutorial', 'getting started with AI', 'no-code AI builder', 'AI agent creation']}
         article={{ datePublished: '2025-12-14', section: 'Getting Started', tags: ['creating AI agent','AI agent setup','1cPlatform tutorial','getting started with AI','no-code AI builder','AI agent creation'] }}
       />

@@ -50,7 +50,7 @@ const allPages = [
   { name: 'Learning Journey', path: 'LearningJourney', description: 'Structured learning paths' },
   { name: 'Certifications', path: 'ProfessionalCertifications', description: 'Professional certifications' },
   { name: 'System Status', path: 'Status', description: 'Platform health status' },
-  { name: 'Cyber Security', path: 'Cyber', description: 'Trust and security information' }
+  { name: 'CyberShield', path: 'CyberShield', description: 'AI threat defense and trust information' }
 ];
 
 // AI topics to filter

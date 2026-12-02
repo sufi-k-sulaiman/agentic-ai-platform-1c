@@ -13,7 +13,7 @@ export default function SupportArticle6() {
       <PageMeta
         title="Integrating with Third-Party Services"
         description="Connect your AI agents with popular third-party services and APIs to extend functionality and automate cross-platform workflows."
-        url="/SupportArticle6"
+        url="/help/integrating-with-third-party-services"
         keywords={['third-party integration', 'API integration', 'service connectors', 'workflow automation', 'external services', 'webhook integration']}
         article={{ datePublished: '2025-12-14', section: 'Integration', tags: ['third-party integration','API integration','service connectors','workflow automation','external services','webhook integration'] }}
       />

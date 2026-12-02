@@ -45,7 +45,7 @@ const pageIndex = [
   { name: 'Learning Journey', path: 'LearningJourney', description: 'Structured paths', keywords: ['learning', 'path', 'journey'] },
   { name: 'Certifications', path: 'ProfessionalCertifications', description: 'Get certified', keywords: ['certification', 'certified', 'credentials'] },
   { name: 'System Status', path: 'Status', description: 'Platform health', keywords: ['status', 'uptime', 'health'] },
-  { name: 'Cyber Security', path: 'Cyber', description: 'Trust & safety', keywords: ['security', 'cyber', 'trust', 'ai ethics'] },
+  { name: 'CyberShield Security', path: 'CyberShield', description: 'AI threat defense', keywords: ['security', 'cyber', 'trust', 'threat detection'] },
   { name: 'Privacy Policy', path: 'Privacy', description: 'Privacy policy', keywords: ['privacy', 'policy', 'data', 'ai governance'] },
   { name: 'Terms of Service', path: 'Terms', description: 'Terms of service', keywords: ['terms', 'legal', 'service'] },
   { name: 'Cookies', path: 'Cookies', description: 'Cookie policy', keywords: ['cookies', 'tracking', 'policy'] }

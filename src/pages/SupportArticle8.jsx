@@ -13,7 +13,7 @@ export default function SupportArticle8() {
       <PageMeta
         title="Managing Your Subscription"
         description="Everything you need to know about managing your 1cPlatform subscription, billing, plan upgrades, downgrades, and renewal cycles."
-        url="/SupportArticle8"
+        url="/help/managing-your-subscription"
         keywords={['subscription management', 'billing', 'plan changes', 'upgrade plan', 'subscription billing', 'plan management']}
         article={{ datePublished: '2025-12-14', section: 'Account Management', tags: ['subscription management','billing','plan changes','upgrade plan','subscription billing','plan management'] }}
       />

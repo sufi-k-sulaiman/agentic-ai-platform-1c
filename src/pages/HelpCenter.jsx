@@ -71,16 +71,16 @@ const faqs = [
 ];
 
 const popularArticles = [
-  { title: 'Creating your first AI agent', views: '50K', page: 'SupportArticle1' },
-  { title: 'API authentication guide', views: '45K', page: 'SupportArticle2' },
-  { title: 'Understanding rate limits', views: '38K', page: 'SupportArticle3' },
-  { title: 'Troubleshooting common errors', views: '35K', page: 'SupportArticle4' },
-  { title: 'Best practices for production', views: '30K', page: 'SupportArticle5' },
-  { title: 'Integrating with third-party services', views: '28K', page: 'SupportArticle6' },
-  { title: 'Monitoring agent performance', views: '25K', page: 'SupportArticle7' },
-  { title: 'Managing your subscription', views: '22K', page: 'SupportArticle8' },
-  { title: 'Team management and permissions', views: '20K', page: 'SupportArticle9' },
-  { title: 'Data security and compliance', views: '18K', page: 'SupportArticle10' }
+  { title: 'Creating your first AI agent', views: '50K', path: '/help/creating-your-first-ai-agent' },
+  { title: 'API authentication guide', views: '45K', path: '/help/api-authentication-guide' },
+  { title: 'Understanding rate limits', views: '38K', path: '/help/understanding-rate-limits' },
+  { title: 'Troubleshooting common errors', views: '35K', path: '/help/troubleshooting-common-errors' },
+  { title: 'Best practices for production', views: '30K', path: '/help/best-practices-for-production' },
+  { title: 'Integrating with third-party services', views: '28K', path: '/help/integrating-with-third-party-services' },
+  { title: 'Monitoring agent performance', views: '25K', path: '/help/monitoring-agent-performance' },
+  { title: 'Managing your subscription', views: '22K', path: '/help/managing-your-subscription' },
+  { title: 'Team management and permissions', views: '20K', path: '/help/team-management-and-permissions' },
+  { title: 'Data security and compliance', views: '18K', path: '/help/data-security-and-compliance' }
 ];
 
 export default function HelpCenter() {
@@ -181,7 +181,7 @@ export default function HelpCenter() {
 
           <div className="space-y-4">
             {popularArticles.map((article, index) => (
-              <Link key={article.title} to={createPageUrl(article.page)}>
+              <Link key={article.title} to={article.path}>
                 <motion.div
                   initial={{ opacity: 0, x: -20 }}
                   whileInView={{ opacity: 1, x: 0 }}

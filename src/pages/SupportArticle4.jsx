@@ -13,7 +13,7 @@ export default function SupportArticle4() {
       <PageMeta
         title="Troubleshooting Common Errors"
         description="Quick solutions to the most common errors you might encounter when working with 1cPlatform agents, APIs, and integrations."
-        url="/SupportArticle4"
+        url="/help/troubleshooting-common-errors"
         keywords={['troubleshooting', 'error handling', 'common errors', 'debugging AI', 'API errors', 'error solutions', 'fixing errors']}
         article={{ datePublished: '2025-12-14', section: 'Troubleshooting', tags: ['troubleshooting','error handling','common errors','debugging AI','API errors','error solutions','fixing errors'] }}
       />
