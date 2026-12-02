@@ -44,6 +44,11 @@ export default function Security() {
         description="Enterprise-grade security for 1C Platform. Learn about our encryption, zero-trust architecture, compliance certifications (SOC 2, ISO 27001, GDPR, HIPAA), data protection, and security best practices."
         url="/Security"
         keywords={['security', 'data protection', 'encryption', 'compliance', 'SOC 2', 'ISO 27001', 'GDPR', 'HIPAA', 'zero trust', 'enterprise security']}
+        service={{
+          type: 'Enterprise AI Security and Compliance',
+          areaServed: 'Worldwide',
+          provider: '1C Platform',
+        }}
         breadcrumbs={[{ name: 'Home', url: '/' }, { name: 'Security', url: '/Security' }]}
       />
 

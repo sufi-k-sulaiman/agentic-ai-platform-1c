@@ -265,6 +265,25 @@ export default function APIReference() {
         description="Complete REST & GraphQL API reference for 1C Platform. Authentication, endpoints, SDKs, webhooks, and code examples in multiple languages."
         url="/api-reference"
         keywords={['API reference', 'REST API', 'GraphQL', 'API documentation', 'SDK', 'API endpoints']}
+        schemas={[
+          {
+            '@context': 'https://schema.org',
+            '@type': 'TechArticle',
+            headline: '1C Platform API Reference',
+            description: 'Complete REST & GraphQL API reference for 1C Platform, including authentication, endpoints, SDKs and webhooks.',
+            url: 'https://1cplatform.com/api-reference',
+            inLanguage: 'en',
+            proficiencyLevel: 'Expert',
+            dependencies: 'REST API, GraphQL, SDKs',
+            about: {
+              '@type': 'SoftwareApplication',
+              name: '1C Platform API',
+              applicationCategory: 'DeveloperApplication',
+              operatingSystem: 'Cloud',
+              publisher: { '@id': 'https://1cplatform.com/#organization' },
+            },
+          },
+        ]}
       />
       
       {/* Hero */}

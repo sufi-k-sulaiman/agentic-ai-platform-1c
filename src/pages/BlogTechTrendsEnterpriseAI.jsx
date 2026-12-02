@@ -248,6 +248,7 @@ export default function BlogTechTrendsEnterpriseAI() {
         <PeopleAlsoAsk
           currentPage="BlogTechTrendsEnterpriseAI"
           questions={getPAA('BlogTechTrendsEnterpriseAI')}
+          emitSchema={false}
         />
 
         <RelatedContent

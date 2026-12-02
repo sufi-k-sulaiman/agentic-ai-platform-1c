@@ -234,6 +234,7 @@ export default function BlogEcommerceAIAutomation() {
         <PeopleAlsoAsk
           currentPage="BlogEcommerceAIAutomation"
           questions={getPAA('BlogEcommerceAIAutomation')}
+          emitSchema={false}
         />
 
         <RelatedContent

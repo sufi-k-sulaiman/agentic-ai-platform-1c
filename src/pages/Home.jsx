@@ -40,10 +40,27 @@ export default function Home() {
           {
             '@context': 'https://schema.org',
             '@type': 'WebSite',
-            potentialAction: {
-              '@type': 'SubscribeAction',
-              target: 'https://1cplatform.com/onboarding',
+            '@id': 'https://1cplatform.com/#website',
+            name: '1C Platform',
+            alternateName: ['1C Platform Agentic AI', '1cplatform.com'],
+            url: 'https://1cplatform.com',
+            description: 'Agentic AI platform for enterprise: autonomous AI agents, ERP, CRM, and management tools.',
+            inLanguage: 'en',
+            publisher: {
+              '@type': 'Organization',
+              '@id': 'https://1cplatform.com/#organization',
+              name: '1C Platform',
             },
+            potentialAction: [
+              {
+                '@type': 'SearchAction',
+                target: {
+                  '@type': 'EntryPoint',
+                  urlTemplate: 'https://1cplatform.com/search-results?q={search_term_string}',
+                },
+                'query-input': 'required name=search_term_string',
+              },
+            ],
           }
         ]}
         faq={[

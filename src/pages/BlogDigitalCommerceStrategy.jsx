@@ -223,6 +223,7 @@ export default function BlogDigitalCommerceStrategy() {
         <PeopleAlsoAsk
           currentPage="BlogDigitalCommerceStrategy"
           questions={getPAA('BlogDigitalCommerceStrategy')}
+          emitSchema={false}
         />
 
         <RelatedContent

@@ -13,6 +13,7 @@ import Top100QuestionsPromo from '@/components/seo/Top100QuestionsPromo';
 
 import { posts } from '@/lib/blogIndexPosts';
 import InternalLinker from '@/components/seo/InternalLinker';
+import { pagePath } from '@/lib/slugs';
 
 
 export default function Blog() {
@@ -78,7 +79,7 @@ export default function Blog() {
               '@type': 'ListItem',
               position: idx + 1,
               name: post.title,
-              url: `https://1cplatform.com/${post.page}`,
+              url: `https://1cplatform.com/${pagePath(post.page)}`,
               image: post.image,
             })),
           }

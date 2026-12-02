@@ -119,6 +119,7 @@ export default function PageMeta({
         },
         publisher: {
           '@type': 'Organization',
+          '@id': `${siteUrl}/#organization`,
           name: SITE_NAME,
           logo: {
             '@type': 'ImageObject',
@@ -236,15 +237,17 @@ export default function PageMeta({
       }
     : null;
 
-  // CollectionPage structured data
+  // CollectionPage structured data (a full object passed in is used as-is)
   const collectionPageJsonLd = collectionPage
-    ? {
-        '@context': 'https://schema.org',
-        '@type': 'CollectionPage',
-        name: title,
-        description,
-        url: fullUrl,
-      }
+    ? typeof collectionPage === 'object'
+      ? { '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, description, url: fullUrl, ...collectionPage }
+      : {
+          '@context': 'https://schema.org',
+          '@type': 'CollectionPage',
+          name: title,
+          description,
+          url: fullUrl,
+        }
     : null;
 
   // Speakable structured data (for voice search optimization)
@@ -384,10 +387,17 @@ export default function PageMeta({
     name: title,
     description,
     url: fullUrl,
+    inLanguage: 'en',
     isPartOf: {
       '@type': 'WebSite',
+      '@id': `${siteUrl}/#website`,
       name: SITE_NAME,
       url: siteUrl,
+    },
+    publisher: {
+      '@type': 'Organization',
+      '@id': `${siteUrl}/#organization`,
+      name: SITE_NAME,
     },
     ...(webPage?.lastReviewed ? { lastReviewed: webPage.lastReviewed } : {}),
   };

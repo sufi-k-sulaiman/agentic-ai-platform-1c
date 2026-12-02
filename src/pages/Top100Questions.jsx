@@ -336,8 +336,9 @@ export default function Top100Questions() {
       </div>
 
       <PeopleAlsoAsk
-        pageName="Top100Questions"
+        currentPage="Top100Questions"
         questions={getPAA('Top100Questions')}
+        emitSchema={false}
       />
 
       <RelatedContent

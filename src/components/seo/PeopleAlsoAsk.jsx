@@ -12,8 +12,10 @@ import InternalLinker from '@/components/seo/InternalLinker';
  * @param {string} currentPage - The pageName (to avoid self-linking)
  * @param {Array} questions - [{ question, answer }]
  * @param {string} [title] - Section title (default "People Also Ask")
+ * @param {boolean} [emitSchema] - Set false when the page already emits FAQPage
+ *   JSON-LD through PageMeta, so a page never carries two FAQPage blocks.
  */
-export default function PeopleAlsoAsk({ currentPage, questions = [], title = 'People Also Ask' }) {
+export default function PeopleAlsoAsk({ currentPage, questions = [], title = 'People Also Ask', emitSchema = true }) {
   if (!questions.length) return null;
 
   // FAQPage JSON-LD for these specific questions
@@ -50,9 +52,11 @@ export default function PeopleAlsoAsk({ currentPage, questions = [], title = 'Pe
         </div>
       </div>
 
-      <script type="application/ld+json">
-        {JSON.stringify(faqJsonLd)}
-      </script>
+      {emitSchema && (
+        <script type="application/ld+json">
+          {JSON.stringify(faqJsonLd)}
+        </script>
+      )}
     </section>
   );
 }

@@ -3,10 +3,11 @@ import { ChevronDown } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 
 /**
- * FAQSection - Visual FAQ accordion with built-in FAQPage schema.
+ * FAQSection - Visual FAQ accordion.
  *
- * Renders an interactive accordion of questions/answers AND emits
- * FAQPage JSON-LD structured data for rich results in search.
+ * Renders an interactive accordion of questions/answers. FAQPage JSON-LD is
+ * emitted once per page by PageMeta (its `faq` prop), so this component never
+ * duplicates the structured data.
  *
  * @param {string} title - Section heading (default "Frequently Asked Questions")
  * @param {string} [subtitle] - Optional subheading
@@ -22,20 +23,6 @@ export default function FAQSection({
   const [openIndex, setOpenIndex] = useState(0);
 
   if (!faqs.length) return null;
-
-  // FAQPage JSON-LD structured data
-  const faqJsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: faqs.map((item) => ({
-      '@type': 'Question',
-      name: item.question,
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: item.answer,
-      },
-    })),
-  };
 
   return (
     <section className={`py-20 bg-gray-50 border-t border-gray-100 ${className}`}>
@@ -84,11 +71,6 @@ export default function FAQSection({
           ))}
         </div>
       </div>
-
-      {/* FAQPage JSON-LD */}
-      <script type="application/ld+json">
-        {JSON.stringify(faqJsonLd)}
-      </script>
     </section>
   );
 }

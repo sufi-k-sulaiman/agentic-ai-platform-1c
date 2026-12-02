@@ -13,6 +13,7 @@ import SeoImage from '@/components/seo/SeoImage';
 import FAQSection from '@/components/seo/FAQSection';
 import { getFAQs } from '@/lib/seoFAQs';
 import { blogPosts } from '@/lib/blogPosts';
+import { pagePath } from '@/lib/slugs';
 
 export default function BlogCategoryHub({
   category,
@@ -30,12 +31,12 @@ export default function BlogCategoryHub({
     "@type": "CollectionPage",
     "name": title,
     "description": description,
-    "url": `https://1cplatform.com/${pageName}`,
+    "url": `https://1cplatform.com/${pagePath(pageName)}`,
     "numberOfItems": posts.length,
     "hasPart": posts.map(p => ({
       "@type": "Article",
       "name": p.title,
-      "url": `https://1cplatform.com/${p.page}`
+      "url": `https://1cplatform.com/${pagePath(p.page)}`
     }))
   };
 

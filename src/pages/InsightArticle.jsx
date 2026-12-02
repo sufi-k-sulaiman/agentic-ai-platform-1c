@@ -65,6 +65,7 @@ export default function InsightArticle() {
           section: cluster?.name || 'Insights',
           tags: article.keywords,
         }}
+        faq={article.faqs?.map((f) => ({ question: f.q, answer: f.a }))}
         breadcrumbs={[
           { name: 'Home', url: '/' },
           { name: 'Insights', url: '/insights' },
